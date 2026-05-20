@@ -1,0 +1,10 @@
+data/
+submissions/*.csv
+experiments/*.json
+experiments/*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+.env
+.DS_Store
